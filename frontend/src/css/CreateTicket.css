@@ -1,0 +1,139 @@
+/* src/css/CreateTicket.css */
+.create-ticket-wrapper {
+    max-width: 700px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+.create-ticket-card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    border: 1px solid #e2e8f0;
+}
+
+.create-ticket-card h2 {
+    margin-top: 0;
+    color: #1e293b;
+    font-size: 1.8rem;
+    margin-bottom: 30px;
+    text-align: center;
+    letter-spacing: -0.5px;
+}
+
+/* Form Layout */
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.form-row .form-group {
+    flex: 1;
+    margin-bottom: 22px;
+}
+
+/* Labels */
+.form-label {
+    display: block;
+    font-size: 0.8rem;
+    color: #64748b;
+    text-transform: uppercase;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+/* Modern Inputs */
+.form-input, .form-textarea, .form-select {
+    width: 100%;
+    padding: 14px 18px;
+    border: 2px solid #e2e8f0;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    color: #334155;
+    background-color: #f8fafc;
+    transition: all 0.3s ease;
+    outline: none;
+}
+
+.form-textarea {
+    resize: vertical;
+    min-height: 120px;
+    font-family: inherit;
+}
+
+/* Focus States */
+.form-input:focus, .form-textarea:focus, .form-select:focus {
+    border-color: #6b73ff;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 4px rgba(107, 115, 255, 0.1);
+}
+
+/* Action Buttons */
+.button-group {
+    display: flex;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.btn-submit {
+    flex: 1;
+    padding: 15px;
+    background: linear-gradient(135deg, #6b73ff 0%, #4d56e5 100%);
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn-submit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(107, 115, 255, 0.3);
+}
+
+.btn-cancel {
+    flex: 1;
+    padding: 15px;
+    background: transparent;
+    color: #64748b;
+    border: 2px solid #cbd5e1;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn-cancel:hover {
+    background: #f1f5f9;
+    color: #334155;
+    border-color: #94a3b8;
+}
+/* --- RESPONSIVE MOBILE LAYOUT --- */
+@media (max-width: 768px) {
+    .create-ticket-wrapper {
+        margin: 20px auto;
+    }
+    
+    .create-ticket-card {
+        padding: 25px 20px;
+    }
+    
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+    
+    .button-group {
+        flex-direction: column-reverse;
+        gap: 10px;
+    }
+}

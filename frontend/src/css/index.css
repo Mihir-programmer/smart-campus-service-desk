@@ -1,0 +1,11 @@
+/* src/index.css */
+* { 
+  box-sizing: border-box; 
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+}
+
+body { 
+  background-color: #f0f4fc; 
+  margin: 0; 
+  padding: 0; 
+}

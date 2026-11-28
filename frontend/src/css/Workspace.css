@@ -1,0 +1,319 @@
+/* src/css/Workspace.css */
+
+/* --- WRAPPER & HEADER --- */
+.workspace-wrapper { 
+    max-width: 1100px; 
+    margin: 40px auto; 
+    padding: 0 20px; 
+}
+
+.workspace-header { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    margin-bottom: 20px; 
+}
+
+.btn-back { 
+    background: transparent; 
+    border: 1px solid #ccc; 
+    padding: 8px 15px; 
+    border-radius: 50px; 
+    cursor: pointer; 
+    transition: all 0.3s; 
+}
+
+.btn-back:hover { 
+    background: #e0e0e0; 
+}
+
+/* --- SPLIT GRID & PANELS --- */
+.workspace-grid { 
+    display: flex; 
+    gap: 20px; 
+    align-items: stretch; 
+    flex-wrap: wrap; 
+}
+
+.workspace-panel { 
+    flex: 1; 
+    min-width: 350px; 
+    background: #ffffff; 
+    border-radius: 16px; 
+    padding: clamp(15px, 3vw, 25px); /* Responsive padding */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12); 
+    border: 1px solid #d1d5db; 
+    display: flex;
+    flex-direction: column; 
+}
+
+.workspace-panel h3 { 
+    margin-top: 0; 
+    color: #222; 
+    border-bottom: 1px solid #eee; 
+    padding-bottom: 15px; 
+    margin-bottom: 20px; 
+}
+
+/* --- TICKET INFO TYPOGRAPHY & GRID --- */
+.info-row { 
+    margin-bottom: 20px; 
+    padding-bottom: 15px;
+    border-bottom: 1px dashed #e2e8f0; 
+}
+
+.info-row:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.info-row.full-width {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 15px;
+}
+
+.info-label { 
+    font-size: 0.75rem; 
+    color: #64748b; 
+    text-transform: uppercase; 
+    font-weight: 800; 
+    letter-spacing: 1px; 
+    margin-bottom: 8px; 
+    display: block; 
+}
+
+.info-value { 
+    font-size: 1.05rem; 
+    color: #0f172a; 
+    line-height: 1.6;
+    font-weight: 500;
+}
+
+.info-value.description-text {
+    display: block;
+    background-color: #f8fafc;
+    padding: 12px 15px;
+    border-radius: 8px;
+    border-left: 4px solid #6b73ff;
+    margin-top: 5px;
+    font-size: 0.95rem;
+}
+
+/* Compact Grid for Ticket Metadata */
+.ticket-meta-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px 20px;
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid #eaeaea;
+    margin-bottom: 20px;
+}
+
+.meta-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.meta-item .info-label {
+    font-size: 11px;
+    text-transform: uppercase;
+    color: #888;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    margin-bottom: 0;
+}
+
+.meta-item .info-value {
+    font-size: 14px;
+    color: #333;
+}
+
+/* --- ADMIN DROPDOWNS & BUTTONS --- */
+.select-dropdown { 
+    width: 100%; 
+    padding: 10px; 
+    border-radius: 8px; 
+    border: 1px solid #ccc; 
+    font-size: 14px; 
+    margin-top: 5px; 
+    outline: none; 
+}
+
+.select-dropdown:focus { 
+    border-color: #6b73ff; 
+}
+
+.btn-danger { 
+    background-color: #ff4757; 
+    color: white; 
+    border: none; 
+    padding: 10px 15px; 
+    border-radius: 8px; 
+    cursor: pointer; 
+    width: 100%; 
+    font-weight: bold; 
+    margin-top: 20px; 
+}
+
+.btn-danger:hover { 
+    background-color: #ff6b81; 
+}
+
+/* --- WORKSPACE CHAT AREA --- */
+.chat-container { 
+    display: flex; 
+    flex-direction: column; 
+    flex: 1; 
+}
+
+.chat-history { 
+    flex: 1; 
+    min-height: 350px; 
+    max-height: 400px; 
+    overflow-y: auto; 
+    background-color: #f0f4f8; 
+    box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.04);
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex; 
+    flex-direction: column; 
+    gap: 15px; 
+    margin-bottom: 20px; 
+}
+
+/* 🎨 THE MAGIC SCROLLBAR */
+.chat-history::-webkit-scrollbar {
+    width: 6px;
+}
+.chat-history::-webkit-scrollbar-track {
+    background: transparent;
+}
+.chat-history::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 10px;
+}
+.chat-history::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+/* --- MESSAGE ALIGNMENT & BUBBLES --- */
+.message-mine { 
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    width: 100%;
+}
+
+.message-other { 
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+}
+
+.chat-meta { 
+    font-size: 0.70rem; 
+    font-weight: 600; 
+    letter-spacing: 0.3px;
+    text-transform: capitalize; 
+    padding: 4px 10px;          
+    border-radius: 12px;        
+    margin-bottom: 6px; 
+    width: fit-content;         
+}
+
+.message-mine .chat-meta { 
+    background-color: #e0e7ff;  
+    color: #3730a3;             
+}
+
+.message-other .chat-meta { 
+    background-color: #e2e8f0;  
+    color: #475569;             
+}
+
+.chat-bubble { 
+    max-width: 80%; 
+    padding: 12px 16px; 
+    font-size: 14px; 
+    line-height: 1.4; 
+    position: relative; 
+    word-wrap: break-word;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05); 
+}
+
+.message-mine .chat-bubble { 
+    background: linear-gradient(135deg, #6b73ff 0%, #4d56e5 100%); 
+    color: white; 
+    border-radius: 18px 18px 4px 18px; 
+}
+
+.message-other .chat-bubble { 
+    background: #f1f3f5; 
+    color: #333; 
+    border-radius: 18px 18px 18px 4px; 
+}
+
+/* --- CHAT INPUTS --- */
+.chat-input-area { 
+    display: flex; 
+    gap: 10px; 
+    border-top: 1px solid #eee; 
+    padding-top: 15px; 
+}
+
+.chat-input { 
+    flex: 1; 
+    padding: 12px 20px; 
+    border: 1px solid #ccc; 
+    border-radius: 50px; 
+    outline: none; 
+    font-size: 14px; 
+}
+
+.chat-input:focus { 
+    border-color: #6b73ff; 
+}
+
+.btn-send { 
+    background: #5a64eb; 
+    color: white; 
+    border: none; 
+    padding: 10px 20px; 
+    border-radius: 50px; 
+    cursor: pointer; 
+    font-weight: bold; 
+    transition: background 0.3s; 
+}
+
+.btn-send:hover { 
+    background: #4a53d4; 
+}
+
+/* --- RESPONSIVE MOBILE LAYOUT --- */
+@media (max-width: 768px) {
+    .workspace-grid {
+        flex-direction: column;
+    }
+    
+    .workspace-panel {
+        width: 100%;
+        min-width: unset;
+    }
+
+    /* Stack the metadata into a single column on phones */
+    .ticket-meta-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .chat-history {
+        min-height: 300px;
+    }
+}

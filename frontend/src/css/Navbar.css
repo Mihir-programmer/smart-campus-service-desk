@@ -1,0 +1,52 @@
+/* src/components/Navbar.css */
+.modern-navbar { 
+  background: linear-gradient(135deg, #6b73ff 0%, #4d56e5 100%); 
+  padding: 15px 40px; 
+  display: flex; 
+  justify-content: space-between; 
+  align-items: center; 
+  box-shadow: 0 4px 15px rgba(77, 86, 229, 0.25); 
+  color: white; 
+}
+
+.modern-navbar .brand-section { display: flex; align-items: center; gap: 10px; }
+.modern-navbar h1 { margin: 0; font-size: 1.4rem; font-weight: bold; letter-spacing: 1px; color: white; }
+.modern-navbar .nav-links { display: flex; gap: 25px; align-items: center; }
+
+.modern-navbar a { 
+  color: rgba(255, 255, 255, 0.85); 
+  text-decoration: none; 
+  font-weight: 500; 
+  font-size: 15px; 
+  transition: color 0.3s; 
+}
+.modern-navbar a:hover { color: #ffffff; }
+
+.nav-logout-btn { 
+  background-color: rgba(255, 255, 255, 0.15); 
+  color: white; 
+  border: 1px solid rgba(255, 255, 255, 0.3); 
+  padding: 8px 20px; 
+  border-radius: 50px; 
+  cursor: pointer; 
+  font-weight: 600; 
+  font-size: 14px; 
+  transition: all 0.3s ease; 
+}
+.nav-logout-btn:hover { background-color: white; color: #4d56e5; }
+/* --- RESPONSIVE MOBILE LAYOUT --- */
+@media (max-width: 768px) {
+    .modern-navbar {
+        flex-direction: column;
+        padding: 15px 20px;
+        gap: 15px;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+}
+
